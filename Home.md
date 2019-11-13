@@ -1,6 +1,6 @@
 Welcome to the kafka-workers wiki!
 
-Running project
+## Running project
 
 Step 1:
 ** npm run build**
