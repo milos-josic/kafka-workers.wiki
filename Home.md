@@ -3,7 +3,7 @@ Welcome to the kafka-workers wiki!
 Running project
 
 Step 1:
- npm run build
+** npm run build**
 This will run the build script defined in package.json file which at the present moment is "build": "tsc --build".
 This command will transform all the typescript files into JavaScript ones and copy them in 'out' folder, specified in tsconfig.json file.
 
